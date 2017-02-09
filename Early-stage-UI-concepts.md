@@ -6,7 +6,7 @@
     * Place video assets
 * Edit scene
 
-# Stack View
+# Stack View (node-based)
 
 * New card
 * Edit card

@@ -1,6 +1,6 @@
-# Scene View
+# Scene View (Grid layout)
 
-* Grid layout (3x3 default, but expandable)
+* 3x3 grid default, but expandable
 * New Scene
     * Import cube map Set
     * Place video assets

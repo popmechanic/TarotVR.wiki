@@ -14,7 +14,7 @@
 * Connect card
 * Set / edit probability weight on card connections
 
-# Card view
+# Card view (Primarily text entry)
 
 * Edit "drama"
 * CRUD Column data

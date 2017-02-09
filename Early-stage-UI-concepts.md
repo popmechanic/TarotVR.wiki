@@ -2,8 +2,8 @@
 
 * Grid layout (3x3 default, but expandable)
 * New Scene
-** Import cube map Set
-** Place video assets
+    * Import cube map Set
+    * Place video assets
 * Edit scene
 
 # Stack View

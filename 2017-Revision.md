@@ -37,7 +37,7 @@ Each Scene Card thus has (both optional):
 1) A frequency value (defaults to 1) that suggests how likely the card is to draw.
 2) A list of conditions that are essentially ONLY IF statements. If the condition isn't present, send the card back to the deck.
 
-And that's it! By doing away with the notion of the scene grid and location, as well as way points and object interactions, we solve a huge number of problems (including forcing a first person perspective, which may not be the creator's intent). Hopefully this makes it easier to ship as well.
+Once a card is drawn and played through, it's discarded. And that's it! By doing away with the notion of the scene grid and location, as well as way points and object interactions, we solve a huge number of problems (including forcing a first person perspective, which may not be the creator's intent). Hopefully this makes it easier to ship as well.
 
 As for the interface to all of this, if we continue with the node editor in Unity's scene view, we're in good shape. It would be awesome to see the Scene Deck as a list of card titles and maybe a UID. If we can reference the scene cards while editing a card, it'll make it easier to have scenes point to one another. Could we just use the inspector? That would be rad.
 

@@ -22,4 +22,4 @@ Looks cool, but how does this work in practice? We need a system to make it easi
 
 Here's my proposal for how this should work in Tarot. We need short little trees stuffed inside of a big random database of scenes. 
 
-![](http://imgur.com/TL3XUIo)
+![](http://imgur.com/TL3XUIo.jpg)

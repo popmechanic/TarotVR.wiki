@@ -17,3 +17,9 @@ Emphasis mine. I am not about to write War and Peace every time I want to ship a
 Voila.
 
 ![](http://imgur.com/DkvbICs.jpg)
+
+Looks cool, but how does this work in practice? We need a system to make it easier to create procedural narratives that have more of the shape of a "web-like" hyper narrative than a true forking one. Ideally it will give the player an increased feeling of agency without requiring the creator to write a huge novel dealing with every outcome.
+
+Here's my proposal for how this should work in Tarot. We need short little trees stuffed inside of a big random database of scenes. 
+
+![](http://imgur.com/TL3XUIo)

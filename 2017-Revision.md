@@ -23,3 +23,21 @@ Looks cool, but how does this work in practice? We need a system to make it easi
 Here's my proposal for how this should work in Tarot. We need short little trees stuffed inside of a big random database of scenes. 
 
 ![](http://imgur.com/TL3XUIo.jpg)
+
+Cards on the left, the whole deck on the right. In this model, scenes are still pretty much the same thing: a fixed camera, and a series of cards (nodes) that each specify a video clip. Conditions are still very useful, as is the ability to store objects.
+
+But when the scene ends, the final card should do one of 3 things:
+
+1) End the game
+2) Redirect to a **specific** next scene
+3) Draw from the Scene Deck
+
+Each Scene Card thus has (both optional):
+
+1) A frequency value (defaults to 1) that suggests how likely the card is to draw.
+2) A list of conditions that are essentially ONLY IF statements. If the condition isn't present, send the card back to the deck.
+
+And that's it! By doing away with the notion of the scene grid and location, as well as way points and object interactions, we solve a huge number of problems (including forcing a first person perspective, which may not be the creator's intent). Hopefully this makes it easier to ship as well.
+
+As for the interface to all of this, if we continue with the node editor in Unity's scene view, we're in good shape. It would be awesome to see the Scene Deck as a list of card titles and maybe a UID. If we can reference the scene cards while editing a card, it'll make it easier to have scenes point to one another. Could we just use the inspector? That would be rad.
+

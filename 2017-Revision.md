@@ -28,7 +28,7 @@ Definitions:
 
 Thread decks contain Event Cards.
 
-Threads have ONLY IF and IF statements that check condition values. IF operators can output modified frequency values. 
+Threads and Events both have ONLY IF and IF statements that check condition values. IF operators can output modified frequency values. 
 
 Event cards are drawn in a series after they have been brought into play by having their parent Thread deck drawn. They specify scene files (environments) and video clips (actors).
 

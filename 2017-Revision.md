@@ -24,12 +24,24 @@ Here's my proposal for how this should work in Tarot. We need short little trees
 
 ![](http://imgur.com/TL3XUIo.jpg)
 
-Cards on the left, the whole deck on the right. In this model, scenes are still pretty much the same thing: a fixed camera, and a series of cards (nodes) that each specify a video clip. Conditions are still very useful, as is the ability to store objects.
+Definitions:
 
-But when the scene ends, the final card should do one of 3 things:
+Thread decks contain Event Cards.
 
-1) End the game
-2) Redirect to a **specific** next scene
+Threads have ONLY IF and IF statements that check condition values. IF operators can output modified frequency values. 
+
+Event cards are drawn in a series after they have been brought into play by having their parent Thread deck drawn. They specify scene files (environments) and video clips (actors).
+
+Event cards are either cutscenes, or terminate in an input action + a draw.
+
+Events and threads may set starting Conditions and Resulting Conditions after input. 
+
+Conditions use string keys and have boolean, numeric, or string values. 
+
+Threads play through a series of events until one of the following three Events are triggered:
+
+1) End game
+2) Redirect to a **specific** next Thread
 3) Draw from the Thread Deck
 
 Each Thread Deck thus has (both optional):
@@ -37,18 +49,5 @@ Each Thread Deck thus has (both optional):
 1) A frequency value (defaults to 1) that suggests how likely the card is to draw.
 2) A list of conditions that are essentially ONLY IF statements. If the condition isn't present, send the deck back to the bottom of the draw pile.
 
-Thread decks contain Event Cards.
-
-Threads have ONLY IF and IF statements that check condition values. IF operators can output modified frequency values. 
-
-Event cards specify scene files (environments) and video clips (actors).
-
-Event cards are either cutscenes, or terminate in an input action, and a draw.
-
-Events and threads may set starting Conditions and Resulting Conditions after input. 
-
-Conditions use string keys and have boolean, numeric, or string values. 
-
 Once an Event is drawn and played through, it's discarded. And that's it! By doing away with the notion of the scene grid and location, as well as way points and object interactions, we solve a huge number of problems (including forcing a first person perspective, which may not be the creator's intent). Hopefully this makes it easier to ship as well.
 
-As for the interface to all of this, if we continue with the node editor in Unity's scene view, we're in good shape. It would be awesome to see the Scene Deck as a list of card titles and maybe a UID. If we can reference the scene cards while editing a card, it'll make it easier to have scenes point to one another. Could we just use the inspector? That would be rad.

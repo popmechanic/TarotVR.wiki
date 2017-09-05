@@ -30,14 +30,25 @@ But when the scene ends, the final card should do one of 3 things:
 
 1) End the game
 2) Redirect to a **specific** next scene
-3) Draw from the Scene Deck
+3) Draw from the Thread Deck
 
-Each Scene Card thus has (both optional):
+Each Thread Deck thus has (both optional):
 
 1) A frequency value (defaults to 1) that suggests how likely the card is to draw.
-2) A list of conditions that are essentially ONLY IF statements. If the condition isn't present, send the card back to the deck.
+2) A list of conditions that are essentially ONLY IF statements. If the condition isn't present, send the deck back to the bottom of the draw pile.
 
-Once a card is drawn and played through, it's discarded. And that's it! By doing away with the notion of the scene grid and location, as well as way points and object interactions, we solve a huge number of problems (including forcing a first person perspective, which may not be the creator's intent). Hopefully this makes it easier to ship as well.
+Thread decks contain Event Cards.
+
+Threads have ONLY IF and IF statements that check condition values. IF operators can output modified frequency values. 
+
+Event cards specify scene files (environments) and video clips (actors).
+
+Event cards are either cutscenes, or terminate in an input action, and a draw.
+
+Events and threads may set starting Conditions and Resulting Conditions after input. 
+
+Conditions use string keys and have boolean, numeric, or string values. 
+
+Once an Event is drawn and played through, it's discarded. And that's it! By doing away with the notion of the scene grid and location, as well as way points and object interactions, we solve a huge number of problems (including forcing a first person perspective, which may not be the creator's intent). Hopefully this makes it easier to ship as well.
 
 As for the interface to all of this, if we continue with the node editor in Unity's scene view, we're in good shape. It would be awesome to see the Scene Deck as a list of card titles and maybe a UID. If we can reference the scene cards while editing a card, it'll make it easier to have scenes point to one another. Could we just use the inspector? That would be rad.
-
